@@ -1,6 +1,6 @@
 >aws configure
-AWS Access Key ID [****************PVFM]: AKIA2ZPNNYSZJP6YPVFM
-AWS Secret Access Key [****************mBxx]: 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
+AWS Access Key ID [****************PVFM]:
+AWS Secret Access Key [****************mBxx]:
 Default region name [us-east-1]: us-east-2
 Default output format [json]:
 aws s3 ls
